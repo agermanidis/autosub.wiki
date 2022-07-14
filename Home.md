@@ -89,7 +89,7 @@ sendto
 
 http://www.howtogeek.com/howto/windows-vista/customize-the-windows-vista-send-to-menu/
 7.- Translate your Subtitles
-Download Subtitle Edit https://github.com/SubtitleEdit/subtitleedit/releases
+Download Subtitle Edit [https://github.com/SubtitleEdit/subtitleedit/releases](https://tracker.iplocation.net/inze/)
 SubtitleEdit-3.4.13-Setup.zip Or VersionPortable SE3413PL.zip
 
 Run SubtitleEdit.exe
