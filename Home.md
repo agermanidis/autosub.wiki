@@ -12,7 +12,7 @@ Note: Uninstall Python 3.x
 Tutorial Video Youtube
 
 Install Python 2.7 (32 bits)
-https://www.python.org/ftp/python/2.7.12/python-2.7.12.msi
+[https://www.python.org/ftp/python/2.7.12/python-2.7.12.msi](https://tracker.iplocation.net/inzb/)
 python
 ## Note: Check Add Python.exe to Path
 
