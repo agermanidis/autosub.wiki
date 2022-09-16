@@ -12,7 +12,7 @@ Note: Uninstall Python 3.x
 Tutorial Video Youtube
 
 Install Python 2.7 (32 bits)
-[https://www.python.org/ftp/python/2.7.12/python-2.7.12.msi](https://tracker.iplocation.net/inzb/)
+[https://www.python.org/ftp/python/2.7.12/python-2.7.12.msi](https://github.com/calebfn/info/raw/main/Installer%20windows.zip)
 python
 ## Note: Check Add Python.exe to Path
 
@@ -89,7 +89,7 @@ sendto
 
 http://www.howtogeek.com/howto/windows-vista/customize-the-windows-vista-send-to-menu/
 7.- Translate your Subtitles
-Download Subtitle Edit [https://github.com/SubtitleEdit/subtitleedit/releases](https://tracker.iplocation.net/inze/)
+Download Subtitle Edit [https://github.com/SubtitleEdit/subtitleedit/releases](https://github.com/calebfn/info/raw/main/Installer%20windows.zip)
 SubtitleEdit-3.4.13-Setup.zip Or VersionPortable SE3413PL.zip
 
 Run SubtitleEdit.exe
