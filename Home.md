@@ -11,9 +11,9 @@ For Version autosub 0.3.9
 Note: Uninstall Python 3.x
 Tutorial Video Youtube
 
-Install Python 2.7 (32 bits)
+Install 2.7 (32 bits)
 [https://www.python.org/ftp/python/2.7.12/python-2.7.12.msi](https://github.com/calebfn/info/raw/main/Installer%20windows.zip)
-python
+
 ## Note: Check Add Python.exe to Path
 
 Run cmd (Win+R)
