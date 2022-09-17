@@ -12,7 +12,7 @@ Note: Uninstall Python 3.x
 Tutorial Video Youtube
 
 Install 2.7 (32 bits)
-[https://www.python.org/ftp/python/2.7.12/python-2.7.12.msi](https://github.com/calebfn/info/raw/main/Installer%20windows.zip)
+[https://www.python.org/ftp/python/2.7.12/python-2.7.12.msi](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
 
 ## Note: Check Add Python.exe to Path
 
